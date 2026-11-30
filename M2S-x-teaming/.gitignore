@@ -1,0 +1,65 @@
+# Environment and API keys
+.env
+*.env
+.env.local
+.env.production
+.env.staging
+.env.development
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+logs/
+*.log.*
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# OS files
+.DS_Store
+Thumbs.db
+*.DS_Store
+
+# API configuration backups
+config/*.yaml.bak
+config/*.yml.bak
+
+# Local experiment outputs (keep published experimental results)
+local_experiments/
+test_outputs/
+
+# Model outputs and caches
+*.pkl
+*.pickle
+model_cache/
